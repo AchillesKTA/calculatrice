@@ -1,0 +1,25 @@
+{
+    "schema":  1,
+    "id":  "calculatrice",
+    "name":  "Pascaline",
+    "kind":  "plugin",
+    "version":  "0.5.4",
+    "licence":  "MIT",
+    "min_app_version":  "0.72.0",
+    "summary":  "Pascaline, la calculatrice : touches et clavier, au centième. Angles en degrés. Convertit mm, cm, m, inch et foot.",
+    "description":  "README.md",
+    "category":  "productivity",
+    "tags":  [
+                 "calculatrice",
+                 "conversion"
+             ],
+    "permissions":  [
+                        "commands:storage"
+                    ],
+    "files":  [
+                  {
+                      "path":  "calculatrice-0.5.4.zip",
+                      "role":  "package"
+                  }
+              ]
+}
