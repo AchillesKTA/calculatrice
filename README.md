@@ -1,8 +1,10 @@
 # Pascaline
 
-Plugiciel SolidCraft.
+![Pascaline](couverture.png)
 
-Pascaline, la calculatrice : touches et clavier, au centième. Angles en degrés. Convertit millimètres, centimètres, mètres, inch et foot. L'onglet Formulaire donne des formules. L'unité du document ne change pas.
+Calculatrice au centième, avec les touches et le clavier. Les angles sont en degrés. Elle convertit les millimètres, centimètres, mètres, inch et foot. L'onglet Formulaire donne des formules. L'unité du document ne change pas.
+
+L'image montre le calcul 12,5 × 25,4, avec le résultat 317,50.
 
 Version actuelle : 0.5.4
 
